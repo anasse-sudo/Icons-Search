@@ -1,11 +1,22 @@
-<div align="center">
+# AI Icon Finder Development Server
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Setup
 
-  <h1>Built with AI Studio</h2>
+1.  **Install Dependencies**:
+    `npm install`
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+2.  **API Keys**:
+    - Ensure `GEMINI_API_KEY` is set in your environment or `.env` file.
+    - You can get a free key from [Google AI Studio](https://aistudio.google.com/app/apikey).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+3.  **Run Development Server**:
+    `npm run dev`
 
-</div>
+4.  **Open in Browser**:
+    Visit `http://localhost:3000`.
+
+## Architecture
+- **Frontend**: React + Vite + Tailwind CSS + Framer Motion.
+- **Backend**: Express (serving frontend + proxying if needed).
+- **AI**: Gemini API (client-side for direct integration).
+- **Icons**: Iconify API for SVG retrieval.

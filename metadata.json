@@ -1,0 +1,6 @@
+{
+  "name": "AI Icon Finder",
+  "description": "Convert any text description into a perfect SVG icon using AI and the Iconify API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
